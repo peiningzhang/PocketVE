@@ -92,7 +92,7 @@ This reports Vina scores, QED, SA, and diversity. Use `--docking_mode none` to s
 
 ### Evaluate 3D geometry
 
-[`run_genbench_eval.py`](scripts/run_genbench_eval.py) evaluates grouped SDFs with a separate GenBench3D installation. See the [GenBench3D setup and command](REPRODUCIBILITY.md#genbench3d-geometry-metrics).
+The [GenBench3D reproduction guide](REPRODUCIBILITY.md#genbench3d-geometry-metrics) gives **79.4771% Valid3D** on the released CFG scale 5 poses using the GenBench3D-published CrossDocked training reference.
 
 ## Results
 
@@ -110,6 +110,8 @@ Vina columns show mean / median. QED, SA, and diversity are medians. High Affini
 | **PocketVE (CFG scale 5)** | −7.44 / −7.89 | −7.93 / −8.19 | −8.72 / −8.89 | 73.9 | 26.4 | 0.64 | 0.71 | 0.71 |
 
 ### 3D geometry
+
+The table below records the paper values. The [evaluation of the released poses](REPRODUCIBILITY.md#genbench3d-geometry-metrics) uses the published training reference and reports 79.4771% for PocketVE at CFG scale 5.
 
 | Method | Valid₃ᴅ (%) ↑ | Strain ↓ | Clash-free (%) ↑ | Centroid distance (Å) ↓ |
 | --- | ---: | ---: | ---: | ---: |
