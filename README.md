@@ -94,6 +94,8 @@ This reports Vina scores, QED, SA, and diversity. Use `--docking_mode none` to s
 
 The [GenBench3D reproduction guide](REPRODUCIBILITY.md#genbench3d-geometry-metrics) gives **79.4771% Valid3D** on the released CFG scale 5 poses using the GenBench3D-published CrossDocked training reference.
 
+The [baseline generated SDF archive](samples/baselines/README.md) contains the grouped poses for the 11 CrossDocked baseline methods.
+
 ## Results
 
 The main CrossDocked2020 benchmark samples 100 ligands per pocket across 100 test pockets. The CFG scale 5 and baseline rows come from Table 1. The CFG scale 1 row comes from the same-checkpoint guidance sweep in Table 5. A dash marks a value that the sweep does not report. [Paper, Table 1](https://arxiv.org/html/2609.08101v3#S4) · [Paper, Appendix F](https://arxiv.org/html/2609.08101v3#A6)
